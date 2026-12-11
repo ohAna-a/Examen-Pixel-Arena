@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Examen UT1 html y css">
+    <meta name="author" content="Ana Suárez">
+    <link rel="stylesheet" href="css/estilos.css"> <!--css-->
+    <link rel="icon" type="image/png" href="img/logo.svg"> <!--logo de la página-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+
+    <title>Pixel arena</title>
+</head>
+<body>
+<header>
+<img src="img/logo.svg" alt="">
+<h1>Pixel Arena</h1>
+<nav>  
+<ul>
+    <li><a href="#Torneos">Torneos</a></li>
+    <li><a href="#Inscripción">Inscripción</a></li>
+    <li><a href="">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+    <section>
+        <h2 id="Torneos">Torneos</h2>
+        <p>Tres torneos, un fin de semana y un único objetivo: subir al podio. 
+            Elije tu juego y apúntate antes de que se acaben las plazas</p>
+    
+<div class="tarjetas">
+    <img src="img/carreras.png" alt="Dibujo con estetica geométrica de un coche en carretera con el sol en la puesta">
+    <h3>Carreras</h3>
+        <p>Circuitos imposibles y derrapes al límite. 
+        Gana quien cruce primero la meta en la gran final</p>
+        <p class="horario">Viernes · 17:00</p>
+</div>
+<div class="tarjetas">
+<img src="img/puzles.png" alt="Dibujo con estética geometrica del tetris">
+    <h3>Puzles</h3>
+        <p>Encaja las piezas más rápido que nadie. 
+        Cada ronda es más veloz que la anterior</p>
+        <p class="horario"> Sábado · 11:00</p>
+</div>
+<div class="tarjetas">
+    <img src="img/ritmo.png" alt="Dibujo con estética geometrica de un juego de ritmo">
+    <h3>Ritmo</h3>
+        <p>Pulsa cada flecha justo a tiempo. 
+            La puntuación más alta se lleva el trofeo</p>
+        <p class="horario">Sábado · 18:00</p>
+</div>
+    </section>
+
+
+    <section id="Inscripción">
+        <h2>Inscripción</h2>
+
+<form action="#" method="post">
+<label for="nombre">Nombre</label>
+<input type="text" id="nombre" name="nombre">
+
+<label for="correo">Correo electrónico</label>
+<input type="email" id="correo" name="correo">
+
+<label for="Torneo">Torneo</label>
+<select id="Torneo" name="Torneo">
+    <option value="Carreras" selected>Carreras</option>
+    <option value="Puzles">Puzles</option>
+    <option value="Ritmo">Ritmo</option>
+</select>
+        <button type="submit">Inscribirme</button>
+    </section>
+<footer id="contacto">
+<p> ¿Dudas? Escríbenos a <a href="mailto:torneos@pixelearena.example">torneos@pixelarena.example</a></p>
+<p>&copy; 2026 Pixel Arena</p>
+</footer>
+
+</main>
+
+</body>
+</html>

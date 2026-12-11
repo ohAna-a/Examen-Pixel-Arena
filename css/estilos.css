@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  background-color: #14121f;
+  color: #f2f2f7;
+  font-family: Arial, sans-serif;
+}
+
+
+header,
+main,
+footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Press Start 2P', monospace;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #39ff88;
+}
+
+h2 {
+  margin-top: 50px;
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 14px;
+  color: #39ff88;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #39ff88;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+}
+
+.logo img {
+  width: 64px;
+  height: 64px;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #f2f2f7;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+#torneos > p {
+  color: #a6a3c2;
+}
+
+.tarjetas {
+  display: flex;
+  gap: 25px;
+}
+
+.tarjeta {
+  flex: 1;
+  padding: 20px;
+  background-color: #221f35;
+  border: 2px solid #3a3560;
+  border-radius: 12px;
+}
+
+.tarjeta img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.horario {
+  color: #ff4fd8;
+  font-weight: bold;
+}
+
+
+form {
+  max-width: 500px;
+  padding: 25px;
+  background-color: #221f35;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+#nombre,
+#correo,
+#torneo {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 2px solid #3a3560;
+  border-radius: 6px;
+  background-color: #14121f;
+  color: #f2f2f7;
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+}
+
+.normas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.normas input,
+.normas label {
+  margin: 0;
+}
+
+button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  background-color: #39ff88;
+  color: #14121f;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 2px solid #39ff88;
+  text-align: center;
+  color: #a6a3c2;
+}
+
+footer a {
+  color: #39ff88;
+}
